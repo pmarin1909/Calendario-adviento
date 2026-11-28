@@ -15,7 +15,7 @@ const CONTENIDO_DIAS = {
         mensaje: "Sé que parece demasiado cliché, pero el día que nos conocimos sentí que no podía resistirme a lo que estaba ocurriendo. No sé si llamarlo amor a primera vista es muy pretencioso, pero te aseguro que algo en mí supo en ese momento que ibas a cambiar por completo mi vida. Esos primeros meses, aunque no fueron tan tranquilos como te hubieran gustado, los tengo guardados con mucho mimo en mi memoria. Repetiría todos y cada uno de esos días con tal de tenerte a mi lado el resto de mi vida. Te quiero, y esta canción siempre me recordará al inicio de nuestra historia.",
         fondoCasilla: "img/casillas/2.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/2.jpeg",
         enlaceTexto: "Escuchar 23 en Spotify",
         enlaceUrl: "https://open.spotify.com/track/03I0v50PLHMxgP5CjzCwt3?si=bccf7cac797c4558"
     },
@@ -53,7 +53,7 @@ const CONTENIDO_DIAS = {
         — Ch`,
         fondoCasilla: "img/casillas/5.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/5.jpeg",
         enlaceTexto: "",
         enlaceUrl: ""
     },
@@ -63,7 +63,7 @@ const CONTENIDO_DIAS = {
         mensaje: "Siento que fuiste tú quien me encontró a mí, y no al revés. Yo estaba perdida sin siquiera saberlo, y cuando te conocí sentí que por fin había llegado a casa, como si hubiese terminado un viaje que ni sabía que estaba haciendo. Desde que nos conocemos he dejado de sentirme sola, tengo una compañera con la que compartir todo y a la que cuidar, y eso es algo que no tiene precio. Gracias por ser tú, por elegirme y por hacerme sentir que todo lo que nos queda por vivir va a ser increíble.",
         fondoCasilla: "img/casillas/6.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/6.jpeg",
         enlaceTexto: "Escuchar El cisne en Spotify",
         enlaceUrl: "https://open.spotify.com/track/5qJvGe9BEcBRV4YD57rZnh?si=2ef408a5297640b0"
     },
@@ -118,7 +118,7 @@ const CONTENIDO_DIAS = {
         Esta canción significa justo eso, cuánto ha cambiado mi perspectiva del amor desde que apareciste tú.`,
         fondoCasilla: "img/casillas/11.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/11.jpeg",
         enlaceTexto: "Escuchar Little Did I Know en Spotify",
         enlaceUrl: "https://open.spotify.com/track/6En4n38HDSmtGxQJu2Tekp?si=460954b9d9684e94"
     },
@@ -162,7 +162,7 @@ const CONTENIDO_DIAS = {
         Encontré esta canción hace un par de años e instantaneamente me llevó a ti. No sé si te escogí o no, pqorque no contemplo ni contemplé otra opción posible, pero cada letra de esta canción me recuerda lo que quiero contigo.  `,
         fondoCasilla: "img/casillas/15.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/15.jpeg",
         enlaceTexto: "Escuchar I Choose You en Spotify",
         enlaceUrl: "https://open.spotify.com/track/01twL64hJwU3kAiSsUsIVa?si=4c448b6f34784331"
     },
@@ -195,7 +195,7 @@ const CONTENIDO_DIAS = {
         — Ch`,
         fondoCasilla: "img/casillas/18.jpeg",
         tema: "",
-        imagen: "img/fotos/",
+        imagen: "img/fotos/18.jpeg",
         enlaceTexto: "",
         enlaceUrl: ""
     },
@@ -206,7 +206,7 @@ const CONTENIDO_DIAS = {
         Te quiero mi todo terreno, sigamos siendo felices.`,
         fondoCasilla: "img/casillas/19.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/19.jpeg",
         enlaceTexto: "Escuchar Whisper en Spotify",
         enlaceUrl: "https://open.spotify.com/track/7Ex7Re4Xqf6ZK4E42CA2GY?si=bd22a3ffe8e642bb"
     },
@@ -236,7 +236,7 @@ const CONTENIDO_DIAS = {
         mensaje: "Hay pocas cosas en este mundo que tengo seguras. No sé dónde vamos a vivir, de qué color serán las paredes de nuestra habitación, o si tendremos un perro. No sé si el universo acabará por darme la razón y tendremos 3 hijos, si trabajaremos en el extranjero, o si seguiremos pasando los veranos junto al mar. Hay muchas cosas más que no sé, pero lo que estoy segura es que en nuestra boda sonará esta canción. Así que, frente a este mundo lleno de cambios y dudas, hoy dejo escrita una promesa: nos casaremos, seremos felices, sonará esta canción y te sacaré a baliar el resto de nuestra vida.",
         fondoCasilla: "img/casillas/22.jpeg",
         tema: "",
-        imagen: "",
+        imagen: "img/fotos/22.jpeg",
         enlaceTexto: "Escuchar Can I Have This Dance en Spotify",
         enlaceUrl: "https://open.spotify.com/track/6YXG34IWbilypPwjBTOrUC?si=2faf889dde834642"
     },
@@ -247,7 +247,7 @@ const CONTENIDO_DIAS = {
         fondoCasilla: "img/casillas/23.jpeg",
         tema: "",
         imagen: "img/fotos/23.jpeg",
-        enlaceTexto: "",
+        enlaceTexto: "Escuchar Love Me Back en Spotify",
         enlaceUrl: "https://open.spotify.com/track/4t43d4WVhoUU9FZTq8tZmL?si=76d4782dcddb4812"
     },
     // REGALO 8: Libro anotado (Before the Coffee Gets Cold)
