@@ -80,7 +80,7 @@ const CONTENIDO_DIAS = {
     // FOTO 2
     8: {
         titulo: "Mi inspiración",
-        mensaje: "Hace tiempo que te lo digo, pero creo que nunca te lo diré lo suficiente como para que te veas con mis ojos. Eres la persona que más me inspira en la vida, y no solo por tu talento y tu creatividad, sino por la forma en la que eres capaz de hacer sentir a los demás. Adoro como te desenvuelves por el mundo, como vas sin saberlo dejando una estela de luz y alegría allá por donde pasas. Todos los que te conocemos somos inmensamente afortunados de compartir universo contiigo. Gracias por hacerme partícipe de esa magia que llevas siempre contigo dentro.",
+        mensaje: "Hace tiempo que te lo digo, pero creo que nunca te lo diré lo suficiente como para que te veas con mis ojos. Eres la persona que más me inspira en la vida, y no solo por tu talento y tu creatividad, sino por la forma en la que eres capaz de hacer sentir a los demás. Adoro como te desenvuelves por el mundo, como vas sin saberlo dejando una estela de luz y alegría allá por donde pasas. Todos los que te conocemos somos inmensamente afortunados de compartir universo contigo. Gracias por hacerme partícipe de esa magia que llevas siempre contigo dentro.",
         fondoCasilla: "img/casillas/8.jpeg",
         tema: "",
         imagen: "img/fotos/8.jpeg",
@@ -90,7 +90,7 @@ const CONTENIDO_DIAS = {
     // NOTA 2
     9: {
         titulo: "Palabras contenidas",
-        mensaje: `Muchas veces, sobre todo a altas horas de la madrugada, se me hablanda un poquito el corazón y me da por pensar en las cosas que no sé decir a plena luz del día. Escribir es sencillo, me da tiempo, marco el ritmo, borro, reescribo, pienso... Pero en vivo y en directo, cuando se trata de mirarte a los ojos... me bloqueo. No porque no lo sienta, si no porque creo que lo siento tanto que se me hace denso en la garganta y se queda a vivir allí. Quiero que sepas que siempre, aunque no lo diga, te quiero y que me siento increíblemente afortunada de tenerte en mi vida. Solo veo un futuro contigo y está plagado de cosas alucinantes. Espero que este calendario te haga sentir un poquito de lo que yo siento por ti.
+        mensaje: `Muchas veces, sobre todo a altas horas de la madrugada, se me ablanda un poquito el corazón y me da por pensar en las cosas que no sé decir a plena luz del día. Escribir es sencillo, me da tiempo, marco el ritmo, borro, reescribo, pienso... Pero en vivo y en directo, cuando se trata de mirarte a los ojos... me bloqueo. No porque no lo sienta, si no porque creo que lo siento tanto que se me hace denso en la garganta y se queda a vivir allí. Quiero que sepas que siempre, aunque no lo diga, te quiero y que me siento increíblemente afortunada de tenerte en mi vida. Solo veo un futuro contigo y está plagado de cosas alucinantes. Espero que este calendario te haga sentir un poquito de lo que yo siento por ti.
         
         «If I loved you less, i might be able to talk about it more.»
         — Jane Austen, Emma`,
@@ -146,7 +146,7 @@ const CONTENIDO_DIAS = {
     14: {
         titulo: "Destino",
         mensaje: `Hoy va otro de esos textos escritos a deshora que creo que tienes derecho a leer, ya que tratan de nosotras:
-        «A partir de ahora me gustaría que el destino decidiera el resto de mi vida. Al fin y a cabo acertó con el color de tus ojos, el sabor de tu sonrisa, y la forma de tus pecas. Me llevó por caminos que no comprendía, por senderos poco ilumnados o quemados por el sol. Y cuando estaba cansada de andas y me detuve, una mano salió a mi encuentro, me tomó el rostro del modo más dulce que había sentido nunca, me miró a los ojos y cometió el mayor acto de rebeldía que jamás había conocido: me sonrió. Y se iluminó el camino.»
+        «A partir de ahora me gustaría que el destino decidiera el resto de mi vida. Al fin y a cabo acertó con el color de tus ojos, el sabor de tu sonrisa, y la forma de tus pecas. Me llevó por caminos que no comprendía, por senderos poco iluminados o quemados por el sol. Y cuando estaba cansada de andar y me detuve, una mano salió a mi encuentro, me tomó el rostro del modo más dulce que había sentido nunca, me miró a los ojos y cometió el mayor acto de rebeldía que jamás había conocido: me sonrió. Y se iluminó el camino.»
 
         — Ch`,
         fondoCasilla: "img/casillas/14.jpeg",
@@ -159,7 +159,7 @@ const CONTENIDO_DIAS = {
     15: {
         titulo: "Te elijo siempre",
         mensaje: `Nunca me canso de mirarte ni de darle las gracias a Dios por haber puesto a alguien tan increíble en mi camino. Que me deje cuidarte y compartir la vida contigo es la mayor suerte que tengo. 
-        Encontré esta canción hace un par de años e instantaneamente me llevó a ti. No sé si te escogí o no, pqorque no contemplo ni contemplé otra opción posible, pero cada letra de esta canción me recuerda lo que quiero contigo.  `,
+        Encontré esta canción hace un par de años e instantaneamente me llevó a ti. No sé si te escogí o no, porque no contemplo ni contemplé otra opción posible, pero cada letra de esta canción me recuerda lo que quiero contigo.  `,
         fondoCasilla: "img/casillas/15.jpeg",
         tema: "",
         imagen: "img/fotos/15.jpeg",
@@ -179,7 +179,7 @@ const CONTENIDO_DIAS = {
     // FOTO 4
     17: {
         titulo: "Nosotras",
-        mensaje: "Me guata la cotidianiedad contigo. Una mañana calmada, levantarnos sin prisa, hacer el desayuno, dar un paseo... Es extraño lo fácil que es acostumbrarse a esa dinámica y lo raro que se hace cuando, después de un par de días de convivencia, toca volver a la realidad. Sin embargo, en lugar de pensar en ese momento en lo malo que es que no te tenga al lado todos los días, prefiero atesorar cada día como una promesa de que, algún día, volveremos a casa juntas y las buenas noches se dirán justo antes de apagar la luz abrazaditas en lugar de en un portal o através de una pantalla. No puedo esperar a formar una vida juntas.",
+        mensaje: "Me gusta la cotidianeidad contigo. Una mañana calmada, levantarnos sin prisa, hacer el desayuno, dar un paseo... Es extraño lo fácil que es acostumbrarse a esa dinámica y lo raro que se hace cuando, después de un par de días de convivencia, toca volver a la realidad. Sin embargo, en lugar de pensar en ese momento en lo malo que es que no te tenga al lado todos los días, prefiero atesorar cada día como una promesa de que, algún día, volveremos a casa juntas y las buenas noches se dirán justo antes de apagar la luz abrazaditas en lugar de en un portal o através de una pantalla. No puedo esperar a formar una vida juntas.",
         fondoCasilla: "img/casillas/17.jpeg",
         tema: "",
         imagen: "img/fotos/17.jpeg",
@@ -233,7 +233,7 @@ const CONTENIDO_DIAS = {
     // CANCIÓN 6: Can I Have This Dance - High School Musical
     22: {
         titulo: "Una promesa",
-        mensaje: "Hay pocas cosas en este mundo que tengo seguras. No sé dónde vamos a vivir, de qué color serán las paredes de nuestra habitación, o si tendremos un perro. No sé si el universo acabará por darme la razón y tendremos 3 hijos, si trabajaremos en el extranjero, o si seguiremos pasando los veranos junto al mar. Hay muchas cosas más que no sé, pero lo que estoy segura es que en nuestra boda sonará esta canción. Así que, frente a este mundo lleno de cambios y dudas, hoy dejo escrita una promesa: nos casaremos, seremos felices, sonará esta canción y te sacaré a baliar el resto de nuestra vida.",
+        mensaje: "Hay pocas cosas en este mundo que tengo seguras. No sé dónde vamos a vivir, de qué color serán las paredes de nuestra habitación, o si tendremos un perro. No sé si el universo acabará por darme la razón y tendremos 3 hijos, si trabajaremos en el extranjero, o si seguiremos pasando los veranos junto al mar. Hay muchas cosas más que no sé, pero lo que estoy segura es que en nuestra boda sonará esta canción. Así que, frente a este mundo lleno de cambios y dudas, hoy dejo escrita una promesa: nos casaremos, seremos felices, sonará esta canción y te sacaré a bailar el resto de nuestra vida.",
         fondoCasilla: "img/casillas/22.jpeg",
         tema: "",
         imagen: "img/fotos/22.jpeg",
@@ -253,7 +253,7 @@ const CONTENIDO_DIAS = {
     // REGALO 8: Libro anotado (Before the Coffee Gets Cold)
     24: {
         titulo: "Feliz Nochebuena",
-        mensaje: `Llegamos al último día del calendario. El regalo de hoy lleva un trocito de mí que espero que te acompañe en el camino que vas a recorrer. Ten presente que siempre seré tu fan número 1 y estaré inmensamente orgullosa de ti. entre sus páginas.       
+        mensaje: `Llegamos al último día del calendario. El regalo de hoy lleva un trocito de mí que espero que te acompañe en el camino que vas a recorrer. Ten presente que siempre seré tu fan número 1 y estaré inmensamente orgullosa de ti. 
         
         Gracias por hacer de este año algo tan especial.`,
         fondoCasilla: "img/casillas/24.jpeg",

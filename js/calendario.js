@@ -42,7 +42,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const estaDesbloqueado = (dia) => {
         if (MODO_PRUEBA) return true;
-        return esDiciembre && dia <= diaHoy;
+        const fechaCasilla = new Date(2026, 11, dia, 0, 0, 0);
+        return hoy >= fechaCasilla;
     };
 
     const abrirModalDia = (dia, slot) => {
