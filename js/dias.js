@@ -1,16 +1,6 @@
 const CONTENIDO_DIAS = {
-    // REGALO 1: Cartas Pokémon
-    1: {
-        titulo: "Empieza nuestro diciembre",
-        mensaje: "Hoy se abre la primera ventanita y estrenamos tus normas: toca regalo por adelantado. Pídeme el paquete nº 1 y a ver si hay suerte con lo que sale dentro.",
-        fondoCasilla: "img/casillas/1.jpeg",
-        tema: "",
-        imagen: "",
-        enlaceTexto: "",
-        enlaceUrl: ""
-    },
     // CANCIÓN 1: 23 - Morat
-    2: {
+    1: {
         titulo: "El principio de todo",
         mensaje: "Sé que parece demasiado cliché, pero el día que nos conocimos sentí que no podía resistirme a lo que estaba ocurriendo. No sé si llamarlo amor a primera vista es muy pretencioso, pero te aseguro que algo en mí supo en ese momento que ibas a cambiar por completo mi vida. Esos primeros meses, aunque no fueron tan tranquilos como te hubieran gustado, los tengo guardados con mucho mimo en mi memoria. Repetiría todos y cada uno de esos días con tal de tenerte a mi lado el resto de mi vida. Te quiero, y esta canción siempre me recordará al inicio de nuestra historia.",
         fondoCasilla: "img/casillas/2.jpeg",
@@ -20,7 +10,7 @@ const CONTENIDO_DIAS = {
         enlaceUrl: "https://open.spotify.com/track/03I0v50PLHMxgP5CjzCwt3?si=bccf7cac797c4558"
     },
     // FOTO 1 + cita de Madeline Miller
-    3: {
+    2: {
         titulo: "I see you",
         mensaje: `Hoy me resultaba difícil poner en palabras el sentimiento que quería expresar. Esa sensación de verte en cualquier parte aunque haya miles de personas alrededor. Por eso, creo que a veces es mejor dejar que alguien que amó hace mucho más tiempo que nosotras lo haga por mí:
 
@@ -32,10 +22,20 @@ const CONTENIDO_DIAS = {
         enlaceTexto: "",
         enlaceUrl: ""
     },
+    // REGALO 1: Cartas Pokémon
+    3: {
+        titulo: "Empieza nuestro diciembre",
+        mensaje: "Hoy se abre la primera ventanita y estrenamos tus normas: toca regalo por adelantado. Pídeme el paquete nº 1 y a ver si hay suerte con lo que sale dentro.",
+        fondoCasilla: "img/casillas/1.jpeg",
+        tema: "",
+        imagen: "",
+        enlaceTexto: "",
+        enlaceUrl: ""
+    },
     // REGALO 2: Álbum de cartas Pokémon
     4: {
         titulo: "Para tenerlo todo en orden",
-        mensaje: "Hoy toca otro paquete físico. Viene directamente conectado con el del día 1 para que no acabe todo perdido por ahí.",
+        mensaje: "Hoy toca otro paquete físico. Viene directamente conectado con el anterior para que no acabe todo perdido por ahí.",
         fondoCasilla: "img/casillas/4.jpeg",
         tema: "",
         imagen: "",

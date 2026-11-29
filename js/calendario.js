@@ -1,6 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Ponlo en false cuando vayas a publicarlo para ella
-    const MODO_PRUEBA = true;
+    const MODO_PRUEBA = false;
 
     // Truco para resetear todo entrando a calendario.html?reset=1
     const params = new URLSearchParams(window.location.search);
